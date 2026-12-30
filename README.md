@@ -40,7 +40,7 @@ Participants earn digital badges across various tracks (Game Badges, Trivia Badg
 ### The Challenge
 - **Manual Tabulation Overhead:** Learners previously tracked badge counts in manual spreadsheets or hand calculations.
 - **Complex Multi-Variable Scoring:** Skill badges yield points only in pairs (0.5 pt each); cohort date windows enforce strict ingestion cutoffs; Facilitator milestones require compound badge thresholds (+5, +15, +25, +35 bonus points).
-- **Miscalculated Swag Cutoffs:** Participants frequently misjudged point requirements for prize counters (Standard, Advanced, Premium, and Champion tiers).
+- **Miscalculated Swag Cutoffs:** Participants frequently misjudged point requirements for prize counters (Trooper, Ranger, Champion, and Legend tiers).
 
 ### The Solution
 A high-performance full-stack web application that:
@@ -100,15 +100,25 @@ flowchart TD
 
 ---
 
-## 5. Swag Tier Progression Model
+## 5. Swag Tier Progression Model (2027)
 
 ```mermaid
 graph LR
-    Start([Enrolled Learner]) --> Standard["Standard Tier<br/>(Base Arcade Badges)"]
-    Standard --> Advanced["Advanced Tier<br/>(Game + Skill Badges)"]
-    Advanced --> Premium["Premium Tier<br/>(High-Volume Milestones)"]
-    Premium --> Champion["Champion Tier<br/>(Ultimate Cohort Milestone)"]
+    Start([Enrolled Learner]) --> Trooper["Trooper Tier<br/>(50 Points)"]
+    Trooper --> Ranger["Ranger Tier<br/>(75 Points)"]
+    Ranger --> Champion["Champion Tier<br/>(95 Points)"]
+    Champion --> Legend["Legend Tier<br/>(120 Points)"]
 ```
+
+### Live 2027 Tools & Guides
+- **Points Calculator & Tracker:** https://arcadeverse.vercel.app/
+- **Facilitator Milestone Tracker:** https://arcadeverse.vercel.app/arcade-facilitator
+- **2027 Point System Rules:** https://arcadeverse.vercel.app/resources/point-system
+- **Swag Tiers & Prize Guide:** https://arcadeverse.vercel.app/resources/swag-tiers
+- **Complete Google Cloud Arcade Guide:** https://arcadeverse.vercel.app/resources/google-cloud-arcade-complete-guide
+- **Community Leaderboard:** https://arcadeverse.vercel.app/google-cloud-arcade-leaderboard
+- **ArcadeVerse Chrome Extension:** https://arcadeverse.vercel.app/resources/chrome-extension
+- **Latest Arcade Updates:** https://arcadeverse.vercel.app/updates
 
 The application renders a visual progress bar indicating distance to each milestone, detailing the exact combination of Game, Trivia, and Skill Badges required to cross the next threshold.
 
